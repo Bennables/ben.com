@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ben.com</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: linear-gradient(-45deg, #ff6b6b, #feca57, #48dbfb, #ff9ff3, #54a0ff);
+      background-size: 400% 400%;
+      animation: shift 15s ease infinite;
+      color: #fff;
+      text-align: center;
+      padding: 2rem;
+    }
+    @keyframes shift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(12px);
+      border-radius: 24px;
+      padding: 3rem 4rem;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    }
+    h1 {
+      font-size: clamp(3rem, 10vw, 6rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    }
+    p { font-size: 1.25rem; margin-top: 0.75rem; opacity: 0.95; }
+    .dots { margin-top: 2rem; display: flex; gap: 0.75rem; justify-content: center; }
+    .dots span { width: 16px; height: 16px; border-radius: 50%; animation: bounce 1.4s ease-in-out infinite; }
+    .dots span:nth-child(1) { background: #ff6b6b; }
+    .dots span:nth-child(2) { background: #feca57; animation-delay: 0.15s; }
+    .dots span:nth-child(3) { background: #1dd1a1; animation-delay: 0.3s; }
+    .dots span:nth-child(4) { background: #5f27cd; animation-delay: 0.45s; }
+    @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>ben.com</h1>
+    <p>Hi, I'm Ben. Something fun is coming soon.</p>
+    <div class="dots"><span></span><span></span><span></span><span></span></div>
+  </main>
+</body>
+</html>
